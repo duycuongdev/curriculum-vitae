@@ -94,21 +94,18 @@
             Kanflow — Real-Time Kanban &amp; AI Workspace
             <span class="entry-tech">(MERN, Socket.IO, Gemini API)</span>
           </span>
-          <span class="entry-right entry-links"><a href="https://kanflow-smart.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo</a> | <a href="https://github.com/duycuongdev/Trello_Web" target="_blank" rel="noopener noreferrer">Frontend</a> | <a href="https://github.com/duycuongdev/Trello_Api" target="_blank" rel="noopener noreferrer">Backend</a></span>
+          <span class="entry-right entry-links">kanflow-smart.vercel.app | github.com/duycuongdev/kanflow-web | github.com/duycuongdev/kanflow-api</span>
         </div>
         <div class="entry-sub-row">
           <span class="entry-subtitle">Solo Fullstack &amp; AI Developer &bull; Test Account: <code>guest@duycuong.dev</code> / <code>Kanflow@2026</code></span>
           <span class="entry-date">2025 – Present</span>
         </div>
         <ul class="cv-list">
-          <li>Built Kanflow Assistant, an in-app AI Copilot powered by Google Gemini 2.5 Flash Lite featuring real-time board context injection, bilingual conversation (Vietnamese and English), and structured action execution (Function Calling) to automatically scaffold complete boards, workflow columns, and task cards from natural language prompts.</li>
-          <li>Engineered a resilient multi-model fallback pool across Gemini inference endpoints with strict JSON output validation to gracefully absorb 503 and 429 high-demand spikes without interrupting active user workflows.</li>
-          <li>Designed and shipped a decoupled full-stack platform comprising 42+ versioned REST endpoints (<code>/v1</code>) on Node.js/Express (deployed on Render) and a responsive React 18/Vite SPA (deployed on Vercel) with SEO-friendly slugs (<code>/boards/:id/:slug</code>) and card modal deep-linking (<code>?cardId=...</code>).</li>
-          <li>Implemented fluid multi-column and card drag-and-drop interactions using <code>@dnd-kit</code> with custom collision detection and optimistic UI updates, backed by Redux Toolkit, Redux Persist, and Axios token-refresh interceptors that queue concurrent 401 requests behind a single refresh cycle.</li>
-          <li>Architected room-based Socket.IO synchronization (<code>board:&lt;id&gt;</code>) for live member presence, instant drag-and-drop broadcasting, real-time discussion comments, board invitations, and server-enforced socket eviction when members are removed.</li>
-          <li>Engineered hardened Dual-Auth security combining HttpOnly cookies with an automatic Bearer header fallback for cookie-blocking browsers (such as Safari ITP), alongside single-use JWT Refresh Token Rotation (reusing a revoked token invalidates all user sessions), Google OAuth 2.0, Brevo email activation/reset, and per-IP rate limiting.</li>
-          <li>Structured MongoDB Native Driver data layers using multi-document transactions (<code>withTransaction</code> with transient WriteConflict retries) for atomic cross-column card moves, Aggregation Pipelines uniting board invitations with <code>DUE SOON</code> / <code>OVERDUE</code> deadline alerts, and Cloudinary media uploads.</li>
-          <li>Enforced Joi request schema validation across all routes, published interactive OpenAPI/Swagger documentation (<code>/v1/docs</code>), and wrote 51 automated unit and integration tests (<code>node --test</code> — covering IDOR authorization, token rotation, realtime security, and AI payload validation) running on GitHub Actions CI.</li>
+          <li>Built a responsive React 18 / Vite SPA &amp; PWA (Material UI, Redux Toolkit, <code>@dnd-kit</code>, bilingual EN/VI) with drag-and-drop Kanban boards, personal schedule (day/week/month/year), and Pomodoro Focus mode.</li>
+          <li>Engineered 42+ REST APIs (<code>/v1</code>) with Node.js, Express.js, and MongoDB (schema validation, indexes, multi-document transactions), deployed on Render &amp; Vercel.</li>
+          <li>Implemented Dual-Auth security (HttpOnly cookies + Bearer fallback), single-use JWT Refresh Token Rotation, Google OAuth 2.0, Brevo email verification, and per-IP rate limiting.</li>
+          <li>Integrated Socket.IO for real-time board updates and live notifications, Cloudinary for media uploads, and an in-app AI Copilot (Gemini 2.5 Flash Lite) with multi-model fallback.</li>
+          <li>Published Swagger/OpenAPI docs (<code>/v1/docs</code>) and 51 automated unit/integration tests (<code>node --test</code>) on GitHub Actions CI.</li>
         </ul>
       </div>
     </section>
